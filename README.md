@@ -2,7 +2,7 @@
 
 🎁 关注/订阅免费送教程+节点+工具，苹果/安卓/电脑全端都有
 
-YouTube https://www.youtube.com/@zhetenglab ｜ X https://x.com/momo4898723
+YouTube https://www.youtube.com/@zhetenglab ｜ X https://x.com/momo4898723 ｜ Telegram https://t.me/zhetenglab
 
 ## 📺 每期视频与教程
 
