@@ -1,2 +1,3 @@
-# 截图待补
-首页及八个栏目截图待补：本地环境无无头浏览器，未伪造截图。部署到测试环境或有浏览器环境后补：首页、AI 工具、VPS 与云服务、免费资源、技术教程、实测实验室、关于我们、联系我们。
+# 页面截图（TASK-0002-R2）
+
+本地 WeasyPrint 渲染（非浏览器截图，搜索框 placeholder 等浏览器细节可能不显示），桌面 1280×900：home/ai-tools/vps-cloud/free-resources/tutorials/real-tests/about/contact-desktop-1.png；手机 390×844：home-mobile-1.png、ai-tools-mobile-1.png。
