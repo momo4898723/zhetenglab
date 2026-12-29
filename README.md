@@ -1,26 +1,23 @@
-# Global Tech Radar（全球科技雷达）中文版 MVP — TASK-0002
+# 折腾实验室 · 资源索引
 
-发现有价值的技术，亲自测试，分享真正有用的东西。
+🎁 关注/订阅免费送教程+节点+工具，苹果/安卓/电脑全端都有
 
-简体中文静态站，8 栏目：首页 / AI 工具 / VPS 与云服务 / 免费资源 / 技术教程 / 实测实验室 / 关于我们 / 联系我们。响应式，分类/标签/搜索，SEO 基础（meta/OG/sitemap/RSS/robots），`/en/` 预留英文版，页脚预留 YouTube / X / Telegram / GitHub 入口。
+YouTube https://www.youtube.com/@zhetenglab ｜ X https://x.com/momo4898723 ｜ Telegram https://t.me/zhetenglab
 
-状态：MVP 草稿，未部署、未正式发布。首批 5 篇为未发布草稿（页面顶部有「草稿 · 未发布」标记），等 GPT 审核与 mo 批准。
+## 📺 每期视频与教程
 
-## 目录
-- `05-website/` 站点源码（纯静态 HTML/CSS，无构建步骤）
-- `06-reports/` 任务报告
-- `screenshots/` 页面截图（待补，见报告说明）
+- 第1期 免费WARP MASQUE节点（H2连不上换H3）
+  - 视频链接待更新
+  - 下载：usque-app https://github.com/GeorgeXie2333/usque-app/releases
+  - 下载：v2rayN https://github.com/2dust/v2rayN/releases
 
-## 依赖说明
-无第三方依赖。仅需任意静态文件服务器（Python http.server / Nginx / Cloudflare Pages 均可）。
+## 🛠 工具下载
 
-## 本地运行指南
-```bash
-cd 05-website
-python3 -m http.server 8000
-# 打开 http://localhost:8000/
-```
-或直接用浏览器打开 `05-website/index.html`。
+- 电脑端：v2rayN https://github.com/2dust/v2rayN/releases 、Clash Verge Rev
+- 安卓端：v2rayNG https://github.com/2dust/v2rayNG/releases 、NextBox
+- 苹果端：Shadowrocket / Streisand（App Store 搜）
 
-## 部署文档（方案，未执行）
-目标：台湾机 lemuel-tw-1（asia-east1，e2-medium）。Nginx 托管静态站（或 Docker Compose），Cloudflare CDN + HTTPS，www 官网、根域名 301，mx 邮件与 blog 不动。每日备份站点文件、每周快照；监控 CPU/内存/磁盘/网络/账单。改 DNS 与正式部署须 mo 批准后执行。
+## ⚠️ 安全提醒
+
+- `config.json` 含私钥，不要外传。
+- 来路不明免费订阅慎用，服务器可能看流量。
