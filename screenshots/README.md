@@ -1,3 +1,2 @@
-# 页面截图（TASK-0002-R2）
-
-本地 WeasyPrint 渲染（非浏览器截图，搜索框 placeholder 等浏览器细节可能不显示），桌面 1280×900：home/ai-tools/vps-cloud/free-resources/tutorials/real-tests/about/contact-desktop-1.png；手机 390×844：home-mobile-1.png、ai-tools-mobile-1.png。
+# 截图说明
+WeasyPrint 本地渲染 + pdftoppm 转 PNG（非真实浏览器截图，未伪造）：首页+7栏目 × 桌面1280×900/手机390×844，共16张。真实 Chrome/Chromium 截图待浏览器环境补。

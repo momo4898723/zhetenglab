@@ -29,3 +29,15 @@ python3 -m http.server 8000
 - 5 篇未批准草稿已移入仓库 `drafts/`，不在公开首页/栏目/RSS/sitemap 出现，部署构建排除（见 `BUILD-EXCLUDE.md`）。
 - 本包不含仓库根目录 README 覆盖；原「折腾实验室·资源索引」README 需账号侧从 main 分支恢复。
 - 域名统一由 `site.config.json` 管理。
+
+## SEO 文件更新流程
+
+域名与已发布页面/文章只在 `site.config.json` 维护（`base_url`、`published_pages`、`published_articles`）。
+修改 `site.config.json` 后，必须重新运行：
+
+```bash
+python3 ../tools/generate_seo.py
+```
+
+该脚本从配置重新生成 `robots.txt`、`sitemap.xml`、`rss.xml`，三处域名以配置为准，不要手工改这三个文件。
+正式域名未批准前不改 DNS、不切换域名。草稿文章不得加入 `published_articles`，审核批准正式发布后才加入并重跑脚本。
